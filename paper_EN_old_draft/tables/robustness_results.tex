@@ -1,0 +1,37 @@
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Robustness Across Alternative Fixed Effects}
+\label{tab:robustness}
+\begin{tabular}{lccc}
+\toprule
+ & (1) & (2) & (3) \\
+ & Baseline & Commodity-month FE & Saturated FE \\
+\midrule
+$\Delta \log(RER_{jt})$ & -0.027 & -0.028 & -- \\
+ & (0.134) & (0.127) &  \\
+$z(L_i) \times \Delta \log(RER_{jt})$ & -0.568 & -0.411 & -0.432 \\
+ & (0.684) & (0.825) & (0.861) \\
+$z(K_i) \times \Delta \log(RER_{jt})$ & -1.091 & -0.954 & -1.035 \\
+ & (0.729) & (0.971) & (0.904) \\
+$z(ProfitMargin_i) \times \Delta \log(RER_{jt})$ & -0.037 & 0.042 & 0.047 \\
+ & (0.082) & (0.104) & (0.105) \\
+$z(Scale_i) \times \Delta \log(RER_{jt})$ & 1.602 & 1.329 & 1.425 \\
+ & (1.292) & (1.574) & (1.615) \\
+$z(ExDep_{ij}) \times \Delta \log(RER_{jt})$ & -0.140\sym{***} & -0.156\sym{**} & -0.004 \\
+ & (0.051) & (0.069) & (0.092) \\
+\midrule
+Commodity-country FE & Yes & Yes & Yes \\
+Month FE & Yes & No & No \\
+Commodity-month FE & No & Yes & Yes \\
+Country-month FE & No & No & Yes \\
+Observations & 41,250 & 41,250 & 41,250 \\
+Commodity-country pairs & 150 & 150 & 150 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\small
+\item Notes: Standard errors clustered by commodity-country pair are reported in parentheses. The pure real exchange rate term is absorbed by country-month fixed effects in column (3). Factor variables are standardized before interaction with real exchange rate growth. \(\sym{*}p<0.10\), \(\sym{**}p<0.05\), \(\sym{***}p<0.01\).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

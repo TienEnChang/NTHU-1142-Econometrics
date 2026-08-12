@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Variable Definitions and Data Sources}
+\label{tab:variable_definitions}
+\small
+\begin{tabularx}{\textwidth}{p{0.18\textwidth}p{0.13\textwidth}X p{0.25\textwidth}}
+\toprule
+Variable & Symbol & Definition & Data source \\
+\midrule
+Export value & $EX_{ijt}$ & Monthly export value from commodity $i$ to destination $j$ in month $t$, measured in New Taiwan dollars. & 財政部關務署 海關進出口統計 \\
+Domestic CPI & $CPI^{TW}_{t}$ & Taiwan consumer price index in month $t$, normalized to a 2010 base. & 主計總處 總體統計資料庫 - 消費者物價基本分類指數 \\
+Foreign CPI & $CPI^{j}_{t}$ & Destination-country consumer price index in month $t$, normalized to a 2010 base. & IMF Data - Consumer Price Index \\
+Nominal exchange rate & $NER_{jt}$ & Nominal exchange rate between the New Taiwan dollar and destination $j$'s currency. & 中央銀行 統計資料庫 - 我國與主要貿易對手通貨對美元之匯率依期間 \\
+Real exchange rate & $RER_{jt}$ & Constructed as $NER_{jt}\times CPI^j_t/CPI^{TW}_t$; higher values indicate real depreciation of the New Taiwan dollar. & N/A (combined) \\
+Labor intensity & $L_i$ & Persons engaged in the matched commodity-level production profile. & 主計總處 110年普查統計表 - 工業及服務業企業單位經營概況 \\
+Capital intensity & $K_i$ & Net assets used in the matched commodity-level production profile. & 主計總處 110年普查統計表 - 工業及服務業企業單位經營概況 \\
+Profit margin & $PM_i$ & $(total\ revenues-total\ expenditures)/total\ revenues$. & 主計總處 110年普查統計表 - 工業及服務業企業單位經營概況 \\
+Production scale & $Scale_i$ & Total value of production in the matched commodity-level production profile. & 主計總處 110年普查統計表 - 工業及服務業企業單位經營概況 \\
+Export dependence & $ExDep_{ij}$ & 2021 annual exports for commodity-country pair $ij$ divided by total value of production for commodity $i$. & N/A (combined) \\
+\bottomrule
+\end{tabularx}
+\end{threeparttable}
+\end{table}

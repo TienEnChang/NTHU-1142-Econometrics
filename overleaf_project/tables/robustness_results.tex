@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{不同落後期長度之穩健性檢驗}
+\label{tab:robustness}
+\small
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular*}{0.94\textwidth}{@{\extracolsep{\fill}}lccc}
+\toprule
+ & \(q=0\) & \(q=1\) & \(q=2\) \\
+\midrule
+平均效果：\(\sum_{\ell=0}^{q}\beta_{\ell}\) & -0.027 & 0.336\sym{**} & 0.262\sym{*} \\
+ & (0.134) & (0.131) & (0.139) \\
+勞動密集度：\(\sum_{\ell=0}^{q}\beta_{L,\ell}\) & -0.568 & -0.153 & -0.600 \\
+ & (0.684) & (0.812) & (0.901) \\
+資本密集度：\(\sum_{\ell=0}^{q}\beta_{K,\ell}\) & -1.091 & -1.300 & -1.464 \\
+ & (0.729) & (0.897) & (1.082) \\
+利潤率：\(\sum_{\ell=0}^{q}\beta_{PM,\ell}\) & -0.037 & -0.046 & -0.070 \\
+ & (0.082) & (0.106) & (0.106) \\
+生產規模：\(\sum_{\ell=0}^{q}\beta_{S,\ell}\) & 1.602 & 1.384 & 1.979 \\
+ & (1.292) & (1.513) & (1.776) \\
+出口依賴程度：\(\sum_{\ell=0}^{q}\beta_{E,\ell}\) & -0.140\sym{***} & -0.132\sym{*} & -0.144\sym{**} \\
+ & (0.051) & (0.071) & (0.065) \\
+\bottomrule
+\end{tabular*}
+\begin{tablenotes}
+\small
+\item 註：括號內為依商品–貿易對象國組合叢集之標準誤差。所有模型皆控制商品–貿易對象國固定效果與月份固定效果。 \(\sym{*}p<0.10\), \(\sym{**}p<0.05\), \(\sym{***}p<0.01\)。
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

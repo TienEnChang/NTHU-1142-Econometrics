@@ -1,0 +1,204 @@
+\documentclass[12pt]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+\else
+  \usepackage{fontspec}
+  \usepackage{xeCJK}
+  \IfFontExistsTF{PingFang TC}
+    {\setCJKmainfont{PingFang TC}}
+    {\IfFontExistsTF{Noto Serif CJK TC}
+      {\setCJKmainfont{Noto Serif CJK TC}}
+      {\setCJKmainfont{Songti TC}}}
+\fi
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+
+\onehalfspacing
+
+\newcommand{\sym}[1]{\ifmmode^{#1}\else\(^{#1}\)\fi}
+
+\title{Exchange Rate Transmission and Export Dependence:\\
+Evidence from Taiwan's Commodity Exports}
+\author{}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This paper studies whether real exchange rate movements are transmitted differently across Taiwan's export commodities. Using a monthly commodity-country panel from 2003 to 2025, I estimate fixed-effects models of export growth on real exchange rate growth and its interactions with commodity characteristics. The baseline specification includes commodity-country fixed effects and month fixed effects, and standardizes all factor variables before interacting them with real exchange rate growth. The main finding is that export dependence is the clearest source of heterogeneous transmission: commodity-country pairs with higher 2021 export dependence exhibit a more negative response to real exchange rate changes. This result is robust to adding commodity-month fixed effects, but disappears when country-month fixed effects are included. The evidence is therefore suggestive of an export-dependence channel, but not sufficient for a strong causal interpretation.
+\end{abstract}
+
+\section{Introduction}
+
+Exchange rate movements are a central channel through which international macroeconomic conditions affect export performance. A depreciation of the domestic currency may increase foreign demand by lowering the relative price of domestic goods, but the strength and direction of this transmission need not be uniform across products. Commodities differ in production structure, scale, profitability, and reliance on foreign markets. These differences may shape how export values respond to real exchange rate changes.
+
+This paper studies heterogeneous exchange rate transmission using Taiwan's commodity exports. The empirical question is whether export growth responds differently to real exchange rate movements depending on commodity-level factor characteristics and commodity-country export dependence. I focus on five mechanisms: labor intensity, capital intensity, profit margin, production scale, and export dependence. Export dependence is measured as 2021 annual exports for a commodity-country pair divided by the commodity's total value of production.
+
+The baseline model relates monthly log export growth to log real exchange rate growth and interactions between real exchange rate growth and standardized factor variables. The model includes commodity-country fixed effects, which absorb persistent bilateral commodity trade relationships, and month fixed effects, which absorb shocks common to all exports in a month. Standard errors are clustered by commodity-country pair.
+
+The main empirical result is concentrated in the export-dependence channel. The average real exchange rate coefficient is small and statistically insignificant, and the interactions with labor, capital, profit margin, and scale are not statistically strong. In contrast, the interaction between export dependence and real exchange rate growth is negative and statistically significant in the baseline specification. This pattern remains when commodity-month fixed effects are added, but it disappears in a more saturated specification with country-month fixed effects. The results should therefore be interpreted as suggestive evidence that export dependence matters for exchange rate transmission, while also indicating that destination-month shocks are important.
+
+The rest of the paper proceeds as follows. Section 2 describes the data preparation and variable construction. Section 3 reports descriptive statistics. Section 4 presents the model specification. Section 5 reports the baseline empirical results. Section 6 examines robustness to alternative fixed effects. Section 7 discusses limitations and possible extensions. Section 8 concludes.
+
+\section{Data and Variable Construction}
+
+The analysis combines export, price, exchange-rate, and commodity-profile data. The export panel records Taiwan's monthly export values by commodity, destination market, and month. The exchange-rate data combine nominal exchange rates with domestic and foreign consumer price indices to construct destination-specific real exchange rates. The commodity profile data provide production and financial characteristics by commodity. The panel indices are commodity \(i\), destination market \(j\), and year-month \(t\).
+
+Table \ref{tab:sample_composition} reports the sample composition. The sample covers 10 destination markets and 15 commodity groups from January 2003 to December 2025. Commodity codes 03, 05, 12, 14, 19, and 21 are excluded because they do not satisfy the complete monthly export coverage or commodity-profile matching requirements used to form the regression sample. After these restrictions, the export panel is balanced with 41,400 commodity-country-month observations. First differencing leaves 41,250 regression observations across 150 commodity-country pairs from February 2003 to December 2025.
+
+\input{tables/sample_composition}
+
+Table \ref{tab:variable_definitions} defines the main variables and reports their data sources. The dependent variable is monthly log export growth:
+\[
+\Delta \log(EX_{ijt}) =
+\log(EX_{ijt}) - \log(EX_{ij,t-1}).
+\]
+The real exchange rate is constructed as
+\[
+RER_{jt}=NER_{jt}\times \frac{CPI^j_t}{CPI^{TW}_t},
+\]
+where \(NER_{jt}\) is the nominal exchange rate, \(CPI^j_t\) is the destination-market consumer price index, and \(CPI^{TW}_t\) is Taiwan's consumer price index. Under this construction, a higher value indicates a real depreciation of the New Taiwan dollar relative to destination market \(j\). The exchange-rate variable used in the regressions is monthly log real exchange rate growth:
+\[
+\Delta \log(RER_{jt}) =
+\log(RER_{jt}) - \log(RER_{j,t-1}).
+\]
+
+The commodity-level variables are constructed from the commodity profile data. Labor intensity is measured by persons engaged:
+\[
+L_i = persons\_engaged_i.
+\]
+Capital intensity is measured by net assets used:
+\[
+K_i = net\_assets\_used_i.
+\]
+Profit margin is defined as
+\[
+ProfitMargin_i =
+\frac{total\_revenues_i - total\_expenditures_i}{total\_revenues_i}.
+\]
+Scale is measured by total value of production:
+\[
+Scale_i = total\_value\_production_i.
+\]
+Finally, export dependence varies at the commodity-country level:
+\[
+ExDep_{ij} =
+\frac{2021\ annual\ exports_{ij}}{total\_value\_production_i}.
+\]
+
+All factor variables are standardized before being interacted with real exchange rate growth. Thus, each interaction coefficient measures how the real exchange rate elasticity changes when the corresponding factor increases by one standard deviation.
+
+\input{tables/variable_definitions}
+
+\section{Descriptive Statistics}
+
+Table \ref{tab:descriptive_statistics} reports descriptive statistics for the regression sample. Monthly export growth is volatile, with a standard deviation of about 36 percentage points. Real exchange rate growth is much less volatile at the monthly frequency, with a standard deviation of about 1.6 percentage points. Export dependence is right-skewed: the median commodity-country pair has 2021 export dependence of 0.012, while the maximum value is above one. This dispersion is important because export dependence is the main dimension along which the baseline estimates find heterogeneous exchange-rate transmission.
+
+\input{tables/descriptive_statistics}
+
+Figure \ref{fig:exdep_dist} shows the distribution of 2021 export dependence across commodity-country pairs. Most pairs have relatively low export dependence, but a small number of pairs are much more exposed to export demand relative to the corresponding commodity's production scale. This motivates treating export dependence as a potential source of heterogeneous transmission rather than assuming a common exchange-rate response across all pairs.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{figures/export_dependence_distribution.pdf}
+\caption{Distribution of 2021 Export Dependence Across Commodity-Country Pairs}
+\label{fig:exdep_dist}
+\end{figure}
+
+\section{Model Specification}
+
+The baseline fixed-effects specification is
+\begin{align}
+\Delta \log(EX_{ijt}) =
+&\ \beta_0 \Delta \log(RER_{jt})
++ \beta_L \left[z(L_i) \times \Delta \log(RER_{jt})\right] \nonumber \\
+&+ \beta_K \left[z(K_i) \times \Delta \log(RER_{jt})\right]
++ \beta_{PM} \left[z(ProfitMargin_i) \times \Delta \log(RER_{jt})\right] \nonumber \\
+&+ \beta_S \left[z(Scale_i) \times \Delta \log(RER_{jt})\right]
++ \beta_E \left[z(ExDep_{ij}) \times \Delta \log(RER_{jt})\right] \nonumber \\
+&+ \alpha_{ij} + \tau_t + \varepsilon_{ijt}.
+\end{align}
+Here, \(\alpha_{ij}\) denotes commodity-country fixed effects and \(\tau_t\) denotes month fixed effects. The commodity-country fixed effects absorb persistent differences in export relationships between a given commodity and destination. The month fixed effects absorb aggregate shocks common to all commodity-country pairs in a given month.
+
+The pure real exchange rate term, \(\Delta \log(RER_{jt})\), is included so that the model has a baseline exchange rate elasticity. Because the factor variables are standardized, \(\beta_0\) can be interpreted as the exchange rate elasticity for the average factor profile. The interaction coefficients then measure how this elasticity changes with commodity or commodity-country characteristics.
+
+In this specification, \(z(\cdot)\) denotes standardization by subtracting the sample mean and dividing by the sample standard deviation. Thus, each interaction coefficient measures how the exchange-rate elasticity changes when the corresponding factor increases by one standard deviation.
+
+The coefficient of greatest interest is \(\beta_E\), the interaction between export dependence and real exchange rate growth. A negative \(\beta_E\) means that higher export dependence is associated with a more negative export-growth response to a real depreciation. All standard errors are clustered at the commodity-country level.
+
+\section{Empirical Results}
+
+Table \ref{tab:baseline} reports the baseline fixed-effects estimates. The coefficient on real exchange rate growth is small and statistically insignificant. This suggests that the baseline model does not find a strong average relationship between real exchange rate growth and export growth at the mean factor profile.
+
+\input{tables/baseline_results}
+
+The interactions with labor, capital, profit margin, and scale are also statistically insignificant. These estimates do not provide strong evidence that exchange rate transmission differs systematically with these commodity-level characteristics in the baseline monthly specification.
+
+The clearest result is the interaction between export dependence and real exchange rate growth. The coefficient is \(-0.140\) and statistically significant at the 1 percent level. Since export dependence is standardized, the estimate implies that a one-standard-deviation increase in export dependence is associated with a 0.140 lower real exchange rate elasticity of export growth. Equivalently, for two commodity-country pairs that differ by one standard deviation in export dependence, a 1 percent real depreciation is associated with an additional 0.14 percentage-point lower monthly export-growth response for the more export-dependent pair.
+
+The sign is important. Under the real exchange rate convention used here, an increase in \(RER_{jt}\) represents a real depreciation of the New Taiwan dollar. The negative export-dependence interaction therefore means that more export-dependent commodity-country pairs respond less favorably, or more negatively, to real depreciations. This is not the simple textbook pattern in which depreciation uniformly raises exports. One interpretation is that the export-dependence measure is also capturing destination-specific demand conditions, production constraints, imported-input exposure, invoicing, or contract timing. The result is therefore evidence of conditional association within a fixed-effects framework, not definitive causal evidence. Still, among the proposed transmission mechanisms, export dependence is the only one that appears statistically meaningful in the baseline model.
+
+\section{Robustness: Alternative Fixed Effects}
+
+The baseline model controls for persistent commodity-country relationships and common month shocks. However, there may also be commodity-specific shocks that vary over time, such as global demand shifts, commodity price movements, or sector-specific supply conditions. To address this concern, I estimate a second model that replaces month fixed effects with commodity-month fixed effects while retaining commodity-country fixed effects.
+
+I also estimate a more saturated specification that includes commodity-country fixed effects, commodity-month fixed effects, and country-month fixed effects. The country-month fixed effects absorb all destination-specific shocks in each month. Because real exchange rate growth varies at the country-month level, the pure \(\Delta \log(RER_{jt})\) term is absorbed in this saturated model. The interaction terms remain identified because factor variables vary across commodities or commodity-country pairs.
+
+Table \ref{tab:robustness} compares the three fixed-effects specifications.
+
+\input{tables/robustness_results}
+
+The export-dependence result is robust to adding commodity-month fixed effects. The coefficient remains negative and statistically significant, moving from \(-0.140\) in the baseline model to \(-0.156\) in the commodity-month fixed-effects model. This suggests that the baseline export-dependence result is not simply driven by shocks common to a commodity in a given month.
+
+However, the result disappears in the saturated specification with country-month fixed effects. The export-dependence coefficient becomes close to zero and statistically insignificant. This indicates that the export-dependence channel is sensitive to absorbing destination-month shocks. In economic terms, part of the baseline relationship may reflect destination-specific conditions that are correlated with both exchange rate movements and export dependence.
+
+The other factor interactions remain statistically weak across all specifications. Overall, the robustness results support a cautious interpretation: export dependence is the strongest suggestive mechanism in the baseline and commodity-month fixed-effects models, but the evidence is not robust to the most demanding destination-time controls.
+
+\section{Discussion and Limitations}
+
+The first limitation is that the model is static and contemporaneous. It estimates the same-month relationship between real exchange rate growth and export growth. In practice, exchange rate transmission may occur with delays because of contracts, shipment timing, invoicing, production planning, or gradual price adjustment. A natural extension is a distributed-lag model:
+\begin{align}
+\Delta \log(EX_{ijt}) =
+\sum_{\ell=0}^{L} \beta_{\ell} \Delta \log(RER_{j,t-\ell})
++ \sum_{\ell=0}^{L} \theta_{\ell}
+\left[Factor_i \times \Delta \log(RER_{j,t-\ell})\right]
++ \alpha_{ij} + \tau_t + \varepsilon_{ijt}.
+\end{align}
+This would allow the exchange rate response to unfold over several months.
+
+The second limitation is endogeneity. Even with fixed effects, real exchange rate changes may be correlated with destination-specific macroeconomic shocks that also affect demand for Taiwan's exports. This is especially relevant because the export-dependence result weakens when country-month fixed effects are included. An instrumental variables approach could help address this issue if a credible instrument for real exchange rate movements were available.
+
+The third limitation concerns causal interpretation. The fixed-effects estimates should be read as conditional associations rather than causal treatment effects. Stronger causal designs would require quasi-experimental variation. For example, a difference-in-differences design could be used if a discrete policy or exchange rate regime change affected some destinations more than others. A regression discontinuity design could be considered if a relevant policy threshold or eligibility cutoff generated plausibly exogenous variation.
+
+\section{Conclusion}
+
+This paper examines whether real exchange rate transmission to Taiwan's exports differs across commodities and destination markets. Using a balanced commodity-country-month panel, the baseline fixed-effects model finds little evidence of a strong average real exchange rate elasticity or heterogeneous transmission by labor, capital, profit margin, or production scale. The clearest baseline pattern is export dependence: commodity-country pairs with higher 2021 export dependence show a more negative export-growth response to real exchange rate changes.
+
+This export-dependence result survives the addition of commodity-month fixed effects, suggesting that it is not simply driven by common commodity-specific shocks. However, it disappears when country-month fixed effects are added, indicating sensitivity to destination-specific time-varying shocks. The evidence is therefore best interpreted as suggestive rather than causal. Future work could extend the model dynamically, address exchange rate endogeneity with instrumental variables, or use quasi-experimental designs such as difference-in-differences or regression discontinuity when suitable institutional variation is available.
+
+\appendix
+
+\section{Construction of Commodity-Profile Variables}
+
+The commodity-profile variables used in the regressions are constructed from the 2021 Industrial and Service Census table on enterprise operating conditions (110年普查統計表 - 工業及服務業企業單位經營概況). The census table is organized by industrial and service subindustry, while the export data are organized by commodity group. The file \texttt{commodity\_profile\_by\_subindustries.csv} therefore uses a commodity-to-subindustry crosswalk rather than direct commodity-level production observations.
+
+The construction proceeds in three steps. First, each export commodity group is matched to one or more relevant census subindustries. Some matches are direct rule-based matches, while others require manual decisions when a commodity group corresponds to several related subindustries. Second, for each commodity group, the matched subindustry values are aggregated by summing enterprise units, persons engaged, total revenues, operating revenues, total expenditures, labor compensation, total value of production, gross value of production, net assets used, and net fixed assets used. Third, the regression variables are constructed from the aggregated profile: labor intensity is persons engaged, capital intensity is net assets used, production scale is total value of production, and profit margin is computed as total revenues minus total expenditures divided by total revenues.
+
+This procedure means that the profile variables should be interpreted as matched industry-profile proxies for commodity-level production characteristics. The match is useful because it brings production-side information into the commodity export panel, but it may introduce measurement error when a trade commodity group does not map cleanly into census subindustries. Commodity groups without reliable profile matches, or without complete export coverage for the regression panel, are excluded from the estimation sample.
+
+\input{tables/commodity_profile_matching}
+
+\end{document}

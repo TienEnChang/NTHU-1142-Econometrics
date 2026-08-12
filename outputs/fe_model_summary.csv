@@ -1,0 +1,21 @@
+export_rows,commodities,countries,months,expected_balanced_rows,missing_export_cells,model,model_label,fixed_effects,regression_observations,regression_commodities,regression_countries,regression_pairs,regression_months,first_regression_month,last_regression_month,r_squared,df_resid,absorbed_fe_rank
+41400,15,10,276,41400,0,rer_only_pair_month,RER-only Pair FE + month FE,commodity-country FE + month FE,41250,15,10,150,275,2003-02,2025-12,4.292724845589291e-07,40825,424
+41400,15,10,276,41400,0,baseline_pair_month,Pair FE + month FE,commodity-country FE + month FE,41250,15,10,150,275,2003-02,2025-12,6.365680975084498e-05,40820,424
+41400,15,10,276,41400,0,lag1_baseline_pair_month,Lag-1 Pair FE + month FE,commodity-country FE + month FE,41100,15,10,150,274,2003-03,2025-12,0.0003254008269610864,40671,423
+41400,15,10,276,41400,0,j_curve_pair_month,J-curve Pair FE + month FE,commodity-country FE + month FE,41100,15,10,150,274,2003-03,2025-12,0.00032560539122017396,40675,423
+41400,15,10,276,41400,0,j_curve_full_pair_month,Full J-curve Pair FE + month FE,commodity-country FE + month FE,41100,15,10,150,274,2003-03,2025-12,0.0004079442784923337,40665,423
+41400,15,10,276,41400,0,lag2_pair_month,Lag-2 Pair FE + month FE,commodity-country FE + month FE,40950,15,10,150,273,2003-04,2025-12,1.002239835012908e-06,40527,422
+41400,15,10,276,41400,0,lag2_full_pair_month,Full Lag-2 Pair FE + month FE,commodity-country FE + month FE,40950,15,10,150,273,2003-04,2025-12,1.0437017607833887e-05,40522,422
+41400,15,10,276,41400,0,j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,commodity-country FE + month FE,40950,15,10,150,273,2003-04,2025-12,0.000334901323071235,40525,422
+41400,15,10,276,41400,0,j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,commodity-country FE + month FE,40950,15,10,150,273,2003-04,2025-12,0.0004281170654534261,40510,422
+41400,15,10,276,41400,0,pair_commodity_month,Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,41250,15,10,150,275,2003-02,2025-12,5.70997780365845e-05,36984,4260
+41400,15,10,276,41400,0,lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,41100,15,10,150,274,2003-03,2025-12,0.0003758654604743006,36849,4245
+41400,15,10,276,41400,0,j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,41100,15,10,150,274,2003-03,2025-12,0.0003655286409972591,36853,4245
+41400,15,10,276,41400,0,j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,41100,15,10,150,274,2003-03,2025-12,0.0004669518028345143,36843,4245
+41400,15,10,276,41400,0,lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,40950,15,10,150,273,2003-04,2025-12,1.1245356594802303e-06,36719,4230
+41400,15,10,276,41400,0,lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,40950,15,10,150,273,2003-04,2025-12,4.3280271812773385e-05,36714,4230
+41400,15,10,276,41400,0,j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,40950,15,10,150,273,2003-04,2025-12,0.00037576682376794235,36717,4230
+41400,15,10,276,41400,0,j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,commodity-country FE + commodity-month FE,40950,15,10,150,273,2003-04,2025-12,0.0005358762815097506,36702,4230
+41400,15,10,276,41400,0,saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,commodity-country FE + commodity-month FE + country-month FE,41250,15,10,150,275,2003-02,2025-12,1.8628786236596362e-05,34221,7024
+41400,15,10,276,41400,0,j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,commodity-country FE + commodity-month FE + country-month FE,41100,15,10,150,274,2003-03,2025-12,6.44619514887923e-05,34091,6999
+41400,15,10,276,41400,0,lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,commodity-country FE + commodity-month FE + country-month FE,41100,15,10,150,274,2003-03,2025-12,4.799848308834065e-05,34096,6999

@@ -1,0 +1,34 @@
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Baseline Fixed-Effects Results}
+\label{tab:baseline}
+\begin{tabular}{lc}
+\toprule
+ & $\Delta \log(EX_{ijt})$ \\
+\midrule
+$\Delta \log(RER_{jt})$ & -0.027 \\
+ & (0.134) \\
+$z(L_i) \times \Delta \log(RER_{jt})$ & -0.568 \\
+ & (0.684) \\
+$z(K_i) \times \Delta \log(RER_{jt})$ & -1.091 \\
+ & (0.729) \\
+$z(ProfitMargin_i) \times \Delta \log(RER_{jt})$ & -0.037 \\
+ & (0.082) \\
+$z(Scale_i) \times \Delta \log(RER_{jt})$ & 1.602 \\
+ & (1.292) \\
+$z(ExDep_{ij}) \times \Delta \log(RER_{jt})$ & -0.140\sym{***} \\
+ & (0.051) \\
+\midrule
+Commodity-country FE & Yes \\
+Month FE & Yes \\
+Observations & 41,250 \\
+Commodity-country pairs & 150 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\small
+\item Notes: Standard errors clustered by commodity-country pair are reported in parentheses. Factor variables are standardized before interaction with real exchange rate growth. \(\sym{*}p<0.10\), \(\sym{**}p<0.05\), \(\sym{***}p<0.01\).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -1,0 +1,30 @@
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{\(q=2\) 動態異質性模型之基準估計結果}
+\label{tab:baseline}
+\small
+\setlength{\tabcolsep}{12pt}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular*}{0.88\textwidth}{@{\extracolsep{\fill}}lccc}
+\toprule
+ & 效果量 & 標準誤差 & \(p\) 值 \\
+\midrule
+當期效果：\(\beta_0\) & -0.158 & 0.145 & 0.280 \\
+一期落後效果：\(\beta_1\) & 0.513\sym{***} & 0.128 & 0.000 \\
+二期落後效果：\(\beta_2\) & -0.094 & 0.128 & 0.467 \\
+累積平均效果：\(\sum_{\ell=0}^{2}\beta_{\ell}\) & 0.262\sym{*} & 0.139 & 0.062 \\
+\addlinespace
+勞動密集度：\(\sum_{\ell=0}^{2}\beta_{L,\ell}\) & -0.600 & 0.901 & 0.506 \\
+資本密集度：\(\sum_{\ell=0}^{2}\beta_{K,\ell}\) & -1.464 & 1.082 & 0.178 \\
+利潤率：\(\sum_{\ell=0}^{2}\beta_{PM,\ell}\) & -0.070 & 0.106 & 0.512 \\
+生產規模：\(\sum_{\ell=0}^{2}\beta_{S,\ell}\) & 1.979 & 1.776 & 0.267 \\
+出口依賴程度：\(\sum_{\ell=0}^{2}\beta_{E,\ell}\) & -0.144\sym{**} & 0.065 & 0.028 \\
+\bottomrule
+\end{tabular*}
+\begin{tablenotes}
+\small
+\item 註：標準誤差依商品–貿易對象國組合叢集。模型控制商品–貿易對象國固定效果與月份固定效果。 \(\sym{*}p<0.10\), \(\sym{**}p<0.05\), \(\sym{***}p<0.01\)。
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

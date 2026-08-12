@@ -1,0 +1,7 @@
+model,model_label,term,label,coefficient,std_error,t_stat,p_value
+baseline_pair_month,Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),-0.026931566353383715,0.13423089083581285,-0.20063612917778806,0.8412567100090259
+baseline_pair_month,Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.5681842118562799,0.6837046665396788,-0.8310374927407422,0.40728216872411616
+baseline_pair_month,Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-1.090665349291999,0.7288346953042099,-1.4964509185951473,0.13665140707967402
+baseline_pair_month,Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),-0.03710012835745901,0.08218044706757464,-0.45144714687366727,0.6523237059071781
+baseline_pair_month,Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.601759419288063,1.2919550479523023,1.2397950082139377,0.21700026917904933
+baseline_pair_month,Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.1404756893629202,0.05140500024219145,-2.7327242233455458,0.007041480371489875

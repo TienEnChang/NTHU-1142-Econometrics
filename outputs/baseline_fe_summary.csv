@@ -1,0 +1,2 @@
+export_rows,commodities,countries,months,expected_balanced_rows,missing_export_cells,model,model_label,fixed_effects,regression_observations,regression_commodities,regression_countries,regression_pairs,regression_months,first_regression_month,last_regression_month,r_squared,df_resid,absorbed_fe_rank
+41400,15,10,276,41400,0,baseline_pair_month,Pair FE + month FE,commodity-country FE + month FE,41250,15,10,150,275,2003-02,2025-12,6.365680975084498e-05,40820,424

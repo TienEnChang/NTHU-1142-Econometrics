@@ -1,0 +1,361 @@
+model,model_label,term,label,coefficient,std_error,p_value
+rer_only_pair_month,RER-only Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),-0.01730130290934741,0.13552048389957766,0.8985857587740964
+rer_only_pair_month,RER-only Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+rer_only_pair_month,RER-only Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+rer_only_pair_month,RER-only Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+baseline_pair_month,Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),-0.026931566353383715,0.13423089083581285,0.8412567100090259
+baseline_pair_month,Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+baseline_pair_month,Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+baseline_pair_month,Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.5681842118562799,0.6837046665396788,0.40728216872411616
+baseline_pair_month,Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-1.090665349291999,0.7288346953042099,0.13665140707967402
+baseline_pair_month,Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),-0.03710012835745901,0.08218044706757464,0.6523237059071781
+baseline_pair_month,Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.601759419288063,1.2919550479523023,0.21700026917904933
+baseline_pair_month,Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.1404756893629202,0.05140500024219145,0.007041480371489875
+baseline_pair_month,Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+baseline_pair_month,Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+baseline_pair_month,Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+baseline_pair_month,Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+baseline_pair_month,Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+baseline_pair_month,Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+baseline_pair_month,Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+baseline_pair_month,Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+baseline_pair_month,Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+baseline_pair_month,Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.4528337388521019,0.10305498222921976,2.1010447092172102e-05
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",0.2278054159443548,0.6818568671104877,0.7387771461398869
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.5674624906918174,0.7495840351850953,0.4502234320480004
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",-0.032234483038918314,0.08495934140686635,0.7049230895565235
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",0.3054201499214542,1.2948255863162608,0.8138516863351535
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",-0.023839925789909455,0.07071716837410247,0.7365034605010834
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+lag1_baseline_pair_month,Lag-1 Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+j_curve_pair_month,J-curve Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),-0.14433217680453364,0.1474284408877922,0.3291677523384232
+j_curve_pair_month,J-curve Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.4887584900531148,0.11838153419799134,6.0535543711032634e-05
+j_curve_pair_month,J-curve Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+j_curve_pair_month,J-curve Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),-0.1552668865616504,0.14616046352925255,0.2898163047215858
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.4914754283641659,0.1168763792954913,4.484827443690231e-05
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.49240305658356287,0.745490845453265,0.5099474137381317
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-0.9381839153969338,0.7724015722574629,0.22642777668103303
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),-0.01987387475586143,0.08634144584787647,0.8182694075150021
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.3849536339353596,1.4068036595822164,0.326481194025666
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.15082692426509,0.05659472749295217,0.008546724606047081
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",0.33901734878281875,0.729678996420555,0.6428877967219038
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.3621602395705701,0.7909099949459504,0.6476890334588683
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",-0.026624912945554052,0.08796083561437913,0.7625478651288821
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",-0.0013372628206275716,1.392674859886629,0.9992351463349514
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",0.019045455553926803,0.07288232832770467,0.7942082366946701
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+j_curve_full_pair_month,Full J-curve Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),,,
+lag2_pair_month,Lag-2 Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",0.02635084750970297,0.11977954879464794,0.8261765235146399
+lag2_pair_month,Lag-2 Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+lag2_pair_month,Lag-2 Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",0.02563652813861591,0.11785492499313933,0.8280959268246388
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",-0.42673577142843416,0.864242756284818,0.6221968170128293
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",-0.25237730484128706,0.8453876801465321,0.7657112529695169
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",-0.03317330747016264,0.11839050926468551,0.7797108528564267
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",0.6472347073998814,1.604466445644975,0.6872355147941771
+lag2_full_pair_month,Full Lag-2 Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",-0.010464640507990897,0.04529902676384811,0.8176220185248932
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),-0.1465813106642568,0.14643786325706074,0.31845950369318515
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.5096083654266175,0.13069161736336543,0.0001454784827865328
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",-0.09332736757451647,0.13133989721331074,0.4784559362360431
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+j_curve_012_pair_month,J-curve 0-2 Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,dlog_rer,dlog(real_exchange_rate),-0.15759994596799565,0.14522925533616218,0.27959440212750364
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.513095597952418,0.128107348642356,9.74818557251522e-05
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",-0.09356019177263601,0.12843877576003104,0.4674863997953581
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.49028630011332536,0.7498097370145255,0.5141964050200675
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-0.8849500115933833,0.7776298853469766,0.25694318262153476
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),-0.02210240803625646,0.08587038132670165,0.797230770813614
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.325777642991046,1.4157877756601616,0.35057021332032445
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.15314874162033332,0.05928759859008395,0.010752439855880702
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",0.4036201488300972,0.8325715222953288,0.6285391213929477
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.4239974316055029,0.8600055805227795,0.6227263277717578
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",-0.017788230936470008,0.10181410479825778,0.8615424590324735
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",0.014739420756319472,1.566075180189262,0.9925032549750351
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",0.03040826731407216,0.08465157686740461,0.7199414682687613
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",-0.5135914862996245,0.9495120359580927,0.589383926851637
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",-0.15524362598859862,0.8840557937313264,0.860843577189147
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",-0.029740285418793717,0.13022488710588723,0.8196667926387539
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",0.6385782004638139,1.7345659099793458,0.7132848417617135
+j_curve_012_full_pair_month,Full J-curve 0-2 Pair FE + month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",-0.02131478759790078,0.0573378111460236,0.71061417257021
+pair_commodity_month,Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),-0.02800335810853477,0.1270909221048361,0.8259071024522269
+pair_commodity_month,Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+pair_commodity_month,Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.4114315541455601,0.8250811284803582,0.6187571757952641
+pair_commodity_month,Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-0.9540786881156896,0.9710363768385242,0.3274283223835671
+pair_commodity_month,Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),0.041635691324792855,0.1044134418575411,0.6906424329361995
+pair_commodity_month,Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.3289779929696777,1.5738045199450033,0.3997793220130842
+pair_commodity_month,Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.15610980846394884,0.06909442003631555,0.025310957232461462
+pair_commodity_month,Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+pair_commodity_month,Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.4539775325019633,0.09765874998340812,7.3019561713137495e-06
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",0.7317278815710972,0.7574150139968914,0.3355666804905054
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.5511434142615564,0.8246875195090346,0.5049724061508587
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",0.016982313388476316,0.09572791203015617,0.8594336505921029
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",-0.2068931120447433,1.428610704087986,0.8850477560222588
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",-0.007104063123543482,0.04515519327162372,0.8752013202996201
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+lag1_pair_commodity_month,Lag-1 Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),-0.14433217680453325,0.13885715742663035,0.3002889593922909
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.48875849005311506,0.11183335939888728,2.3133524251300337e-05
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+j_curve_pair_commodity_month,J-curve Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),-0.15707423579340704,0.1368622022563716,0.252939400053071
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.49330059222819583,0.1089868523022229,1.2198844320941507e-05
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.5245306402314963,0.914634231672028,0.5671797212607228
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-0.8263618124874863,1.0750840877413574,0.4433185938781209
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),0.05507199980443119,0.11344036263964395,0.6280553996884047
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.3278236977018048,1.7576587511457527,0.4511714453847602
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.1724606195218254,0.06812392616944808,0.012391962028279706
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",0.861833220707542,0.8590792881209725,0.317388053217791
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.3507650198799227,0.9328800943117956,0.7074500326729622
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",0.0051481974184089015,0.10734620253300445,0.9618132833967609
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",-0.5318675276064566,1.6284408852891563,0.7444200750557717
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",0.041950014296379,0.044588027664528775,0.34831180654395977
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+j_curve_full_pair_commodity_month,Full J-curve Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",0.026350847509701396,0.11722297343934704,0.8224486718669015
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+lag2_pair_commodity_month,Lag-2 Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",0.02550290580038894,0.11474232613380174,0.8244139775074075
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",-1.18980264144109,1.0328692346212696,0.2511909775693409
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",-0.9845191525568512,1.0066596016882867,0.3296565844565771
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",-0.11252862211165053,0.1308226664323245,0.39108192375121975
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",2.1445660302397025,1.9414140859295124,0.27109570580738673
+lag2_full_pair_commodity_month,Full Lag-2 Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",-0.012422181896297924,0.054742643305079025,0.8207972508573403
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),-0.14658131066425648,0.13882815282784353,0.29274701603287645
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.5096083654266171,0.12644609870116696,8.857645097534883e-05
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",-0.09332736757451646,0.1306848939108046,0.47625758085765557
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+j_curve_012_pair_commodity_month,J-curve 0-2 Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,dlog_rer,dlog(real_exchange_rate),-0.15941932611710727,0.13692695800611604,0.24617726482143631
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",0.515425670265004,0.12204793281961501,4.1756722302587816e-05
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",-0.0943638540259605,0.12676295485421576,0.4577997419141704
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.602828196434291,0.9096783961775555,0.5085575415795848
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-0.8397907890876665,1.0709154424302296,0.43417920657995235
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),0.049861778980731235,0.11242475653662412,0.6580384570973457
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.4203678353451739,1.7452647350570203,0.41703478252397297
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.17518302382801793,0.07072716411057418,0.014371332970759328
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",1.3028487334717669,0.9872248347420606,0.1889565516153027
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.05561924471886498,1.0234437743349025,0.9567329467083017
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",0.03166848065977153,0.11925918432926796,0.7909579842941692
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",-1.2627924621884596,1.840142053615861,0.493623688978172
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",0.05846511838686916,0.05375283385482748,0.2784989475799729
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",-1.4974402021613125,1.1339661167184452,0.18868174008637853
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",-0.9620132583107216,1.0664363069833631,0.36846909690903373
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",-0.12158257570956697,0.14075855569528462,0.3891043019977962
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",2.433850731412414,2.1003819950432128,0.2484054618405687
+j_curve_012_full_pair_commodity_month,Full J-curve 0-2 Pair FE + commodity-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",-0.03204540017726388,0.061396286721609225,0.6024846372229096
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,dlog_rer,dlog(real_exchange_rate),,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.4324678071034401,0.8608790094161914,0.6161586848547334
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-1.034860725123617,0.9044800832574937,0.25439624015117784
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),0.04728202809047651,0.1049946435442494,0.6531285014847861
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.4247327857126415,1.6147500057344817,0.37902280671819766
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),-0.003674917051399809,0.09198811667788008,0.9681865393574925
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+saturated_pair_commodity_month_country_month,Pair FE + commodity-month FE + country-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,dlog_rer,dlog(real_exchange_rate),,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),-0.5460484649092079,0.9527362812316292,0.5674158596193275
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),-0.9183580705358981,1.024461893449412,0.3714693370943303
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),0.06223568491431572,0.11371970464267582,0.5850102018376113
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_total_value_production,z(total_value_production) x dlog(RER),1.434136247068255,1.8144400121320832,0.4305494715270106
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),0.009135974943024693,0.09162057111647541,0.9207043709400146
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",0.8603881092200265,0.8363348916899347,0.3052594573450425
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.3362211158358392,0.9106693957313616,0.7125011780598915
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",0.002344316903235666,0.10767315384155214,0.9826585372142729
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",-0.5435155504773119,1.6031899135592953,0.7350709951929508
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",-0.0038890844941033044,0.0522778069776993,0.9407977401235976
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+j_curve_full_saturated_pair_commodity_month_country_month,Full J-curve Pair FE + commodity-month FE + country-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,dlog_rer,dlog(real_exchange_rate),,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,dlog_rer_l1,"dlog(real_exchange_rate), lag 1",,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,dlog_rer_l2,"dlog(real_exchange_rate), lag 2",,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_persons_engaged,z(persons_engaged) x dlog(RER),,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_net_assets_used,z(net_assets_used) x dlog(RER),,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_profit_margin,z(ProfitMargin) x dlog(RER),,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_total_value_production,z(total_value_production) x dlog(RER),,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_exdep_2021,z(ExDep_2021) x dlog(RER),,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l1_persons_engaged,"z(persons_engaged) x dlog(RER), lag 1",0.730942824244823,0.7260149571609287,0.3156690670943267
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l1_net_assets_used,"z(net_assets_used) x dlog(RER), lag 1",-0.5541690000659913,0.777962559898123,0.47737206711927727
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l1_profit_margin,"z(ProfitMargin) x dlog(RER), lag 1",0.017194921558334512,0.09599478226185204,0.8580840716260729
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l1_total_value_production,"z(total_value_production) x dlog(RER), lag 1",-0.20330949273673007,1.3729743939117844,0.882480157235024
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l1_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 1",-0.0013930474118944297,0.056792160317468025,0.9804635768600517
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l2_persons_engaged,"z(persons_engaged) x dlog(RER), lag 2",,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l2_net_assets_used,"z(net_assets_used) x dlog(RER), lag 2",,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l2_profit_margin,"z(ProfitMargin) x dlog(RER), lag 2",,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l2_total_value_production,"z(total_value_production) x dlog(RER), lag 2",,,
+lag1_saturated_pair_commodity_month_country_month,Lag-1 Pair FE + commodity-month FE + country-month FE,int_l2_exdep_2021,"z(ExDep_2021) x dlog(RER), lag 2",,,
