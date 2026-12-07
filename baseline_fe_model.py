@@ -479,24 +479,28 @@ def absorb_fixed_effects(
     values: np.ndarray,
     groups: list[np.ndarray],
     tolerance: float = 1e-10,
-    max_iterations: int = 1000,
 ) -> np.ndarray:
+    """Absorb commuting fixed effects in one pass (complete balanced panel)."""
     residualized = values.astype(float, copy=True)
-    previous_norm = np.inf
+    scale = np.maximum(1.0, np.max(np.abs(residualized), axis=0))
 
-    for _ in range(max_iterations):
-        for group in groups:
-            frame = pd.DataFrame(residualized)
-            frame["_group"] = group
-            means = frame.groupby("_group", sort=False).transform("mean").to_numpy()
-            residualized -= means
+    for group in groups:
+        frame = pd.DataFrame(residualized)
+        frame["_group"] = group
+        means = frame.groupby("_group", sort=False).transform("mean").to_numpy()
+        residualized -= means
 
-        current_norm = float(np.linalg.norm(residualized))
-        if abs(previous_norm - current_norm) <= tolerance * max(1.0, previous_norm):
-            return residualized
-        previous_norm = current_norm
+    # A later projection must not reintroduce an earlier fixed effect.
+    for group in groups:
+        frame = pd.DataFrame(residualized)
+        frame["_group"] = group
+        means = frame.groupby("_group", sort=False).mean().to_numpy()
+        if not np.all(np.abs(means) <= tolerance * scale):
+            raise RuntimeError(
+                "Single-pass fixed-effect absorption failed: group means are not zero."
+            )
 
-    raise RuntimeError("fixed-effect absorption did not converge")
+    return residualized
 
 
 def absorbed_fe_rank(sample: pd.DataFrame, absorb_columns: list[str]) -> int:
