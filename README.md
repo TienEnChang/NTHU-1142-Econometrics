@@ -24,9 +24,19 @@ The main `q = 2` specification reports:
 | Cumulative average response, lags 0–2 | 0.262 | 0.062 |
 | Cumulative export-dependence interaction, lags 0–2 | −0.144 | 0.028 |
 
-The positive average response provides **partial support for H1**. **H2 is significant in the opposite direction**: for a 1% real depreciation, export dependence one standard deviation higher corresponds to an estimated cumulative export-growth response about 0.144 percentage points lower. The cumulative interactions in H3 and H4 are not statistically significant at the 5% level.
+The positive average response provides **partial support for H1**. **H2 is significant in the opposite direction**: for a 1% real depreciation, export dependence one standard deviation higher corresponds to an estimated cumulative export-growth response about 0.144 percentage points lower. The cumulative interactions with labor intensity, capital intensity, profit margin, and production scale (H3 and H4) are not statistically significant at the 5% level.
 
-The export-dependence interaction remains negative across `q = 0, 1, 2`, making it the most consistent source of heterogeneity in the presented lag-length comparison.
+The lag-length comparison on slide 10 reports:
+
+| Maximum lag `q` | Cumulative average response | Cumulative export-dependence interaction |
+| ---: | ---: | ---: |
+| 0 | −0.027 | −0.140*** |
+| 1 | 0.336** | −0.132* |
+| 2 | 0.262* | −0.144** |
+
+Significance markers: * p < 0.10; ** p < 0.05; *** p < 0.01.
+
+The cumulative average response is not significant at `q = 0`, becomes positive and significant at the 5% level at `q = 1`, and weakens in size and significance at `q = 2`. The export-dependence interaction remains negative across all three specifications, with varying significance. This supports the presentation's interpretation of export dependence as the most consistent source of heterogeneity in the lag-length comparison, in the opposite direction to H2.
 
 ## Getting Started
 

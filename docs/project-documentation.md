@@ -32,9 +32,19 @@ The presentation interprets these results as follows:
 
 - **H1, partially supported:** the positive response is concentrated in the one-month-lagged term. The cumulative average response is positive but only significant at the 10% level in the main model.
 - **H2, significant in the opposite direction:** for a 1% real depreciation, a commodity–partner pair with export dependence one standard deviation higher has an estimated cumulative export-growth response about **0.144 percentage points lower**.
-- **H3 and H4, not supported by statistically significant cumulative effects:** employment, assets, production scale, and profit margin do not show significant cumulative interactions at the 5% level.
+- **H3 and H4, not supported by statistically significant cumulative effects:** labor intensity, capital intensity, profit margin, and production scale do not show significant cumulative interactions at the 5% level.
 
-Across lag lengths **q = 0, 1, and 2**, the average response changes from −0.027 to 0.336 and 0.262, while the export-dependence interaction remains negative at −0.140, −0.132, and −0.144. The direction of the heterogeneity result is consistent across these specifications, with varying significance.
+The lag-length comparison on slide 10 reports:
+
+| Maximum lag `q` | Cumulative average response | Cumulative export-dependence interaction |
+| ---: | ---: | ---: |
+| 0 | −0.027 | −0.140*** |
+| 1 | 0.336** | −0.132* |
+| 2 | 0.262* | −0.144** |
+
+Significance markers: * p < 0.10; ** p < 0.05; *** p < 0.01.
+
+The cumulative average response is not significant at `q = 0`, becomes positive and significant at the 5% level at `q = 1`, and weakens in size and significance at `q = 2`. The export-dependence interaction remains negative across all three specifications, with varying significance. This supports the presentation's interpretation of export dependence as the most consistent source of heterogeneity in the lag-length comparison, in the opposite direction to H2.
 
 These findings describe conditional associations rather than causal effects.
 
